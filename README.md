@@ -1,8 +1,8 @@
 # Hi there 👋 I'm Artem! I turn research into shipped products.
 - 🇷🇺 I live in Moscow, Russia.
-- 🧭 Former iOS developer, now a systems analyst focused on system architecture and integrations. Diving deep into agentic workflows, LLM pipelines, and production ML systems.
-- 📱 Spent 5+ years writing code in Big Tech, mostly in Swift (UIKit + Combine).
-- 🎨 I'm also passionate about GO.
+- 🧭 Former developer, now a systems analyst focused on system architecture and integrations. Diving deep into agentic workflows, LLM pipelines, and production ML systems.
+- 📱 Spent 3+ years writing code in Big Tech, mostly in Swift (UIKit + Combine).
+- 🎨 I'm also passionate about GO and Python.
 - 🎬 [Educational programming videos on YouTube](https://www.youtube.com/@SystemPanch/videos)
 - ✉️ You can shoot me at (email: ymrtpnch@gmail.com) or (telegram: @ArtemPanche).
 
